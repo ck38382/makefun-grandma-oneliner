@@ -7,10 +7,11 @@ Writes the funniest one-line text a grandma would send
 import os
 import sys
 
-LINE = (
-    "Honey, I waved at the church security camera and it waved back. "
-    "Either I'm famous, or that nice man owes me coffee."
+SENTENCES = (
+    "Honey, I waved at the church security camera and it waved back.",
+    "Either I'm famous, or that nice man owes me coffee.",
 )
+LINE = " ".join(SENTENCES)
 
 
 def output_dir() -> str:
